@@ -52,7 +52,7 @@ chmod +x deploy.sh
 3. Ensure your SSH key has proper permissions:
 
 ```bash
-chmod 400 ~/.ssh/stage0-key.pem
+chmod 400 ~/.ssh/<xxxxx>.pem
 ```
 
 ---
@@ -85,7 +85,7 @@ Personal Access Token: [hidden]
 Branch: main
 SSH User: ubuntu
 Server IP: 13.51.70.127
-SSH Key Path: ~/.ssh/stage0-key.pem
+SSH Key Path: ~/.ssh/<xxxxxx>.pem
 App Internal Port: 3000
 ```
 
